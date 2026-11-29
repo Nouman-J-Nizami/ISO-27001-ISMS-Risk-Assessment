@@ -1,35 +1,28 @@
 # ISO/IEC 27001 ISMS & Information Security Risk Assessment
 
-**Prepared by Nouman J.**
+**Prepared by Nouman Nizami**
 
-*ISMS • Information Security Risk • Compliance • Enterprise GRC*
+*ISMS · Risk Treatment · Statement of Applicability · Control Testing*
 
 ## About the Project
 
-This synthetic enterprise case study models an Information Security Management System (ISMS) aligned to ISO/IEC 27001. It demonstrates how information-security risks are identified, treated, mapped to controls, evidenced and reviewed through a continual-improvement cycle.
+A synthetic case study of an ISO/IEC 27001:2022 Information Security Management System for a fictional organisation with corporate IT, cloud workloads, suppliers and an OT data interface. It follows the chain from asset to risk, control, evidence, test result and remediation.
 
-## What This Project Demonstrates
+## What the Assessment Contains
 
-- ISMS governance and scope
-- Information-security risk assessment
-- Statement of Applicability
-- Annex A control domains
-- Asset and information protection
-
-## Framework / Focus
-
-**ISMS • Information Security Risk • Annex A • Continual Improvement**
+- ISMS scope and interested parties (Clause 4) and governance roles (Clause 5)
+- Asset inventory with confidentiality, integrity and availability ratings
+- Risk methodology with acceptance criteria and a register of seven principal risks with target residual scores
+- **Statement of Applicability covering all 93 Annex A controls**: 66 implemented, 24 partial, 2 planned, 1 excluded with justification
+- Sample control tests: privileged access recertification, MFA, supplier assessments, backup restore
+- Findings, remediation roadmap, KPI/KRI dashboard and management review decisions
 
 ## Assessment
 
-The complete professional case study is available in:
+The complete case study is available in:
 
-[*ISO_27001_ISMS_Risk_Assessment.pdf*](./ISO_27001_ISMS_Risk_Assessment.pdf)
-
-## Professional Focus
-
-**ISMS • Information Security Risk • Compliance • Enterprise GRC**
+[**ISO_27001_ISMS_Risk_Assessment.pdf**](./ISO_27001_ISMS_Risk_Assessment.pdf)
 
 ## Disclaimer
 
-Synthetic portfolio case study created for professional demonstration. It does not represent a real client engagement, audit opinion, certification or production implementation.
+Synthetic portfolio case study created for professional demonstration, with a fictional organisation and illustrative data. It does not represent a real client engagement, legal advice, audit opinion, certification or production implementation. ISO references are cited by number with short paraphrases; the standard text is not reproduced.
